@@ -1,0 +1,33 @@
+﻿# Dependencies, generated frontend/backend output, and local caches
+node_modules/
+.npm-cache/
+.m2repo/
+backend/.m2repo/
+dist/
+backend/target/
+
+# Local secrets: retain the sample files only
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Local databases and runtime files
+backend/data/
+*.mv.db
+*.trace.db
+*.lock.db
+*.log
+
+# Browser automation profiles and local captures
+browser-profile/
+browser-profile-*/
+flowsketch-preview.png
+flowsketch-*.png
+drag-image-test.png
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
